@@ -24,11 +24,33 @@
   </nav>
   <h1>Release Notes</h1>
 <p class="lead">What changed in each Play Store ship of Potty Rogue (Internal or Production). Interim builds between uploads are folded into the next shipped version. Numbers and names link into the rest of the wiki so they stay honest.</p>
+<section class="release" id="v1-0-48">
+  <h2>Version 1.0.48</h2>
+  <p class="muted">November 25, 2026</p>
+  <p>Elite Floater revive timing, safer Flush Portals and Rubber Gloves, and tester UX fixes on both stores.</p>
+<h3>Both platforms</h3>
+<ul>
+<li><a href="baddies.html#floater">Floater+</a> Quick Return now escalates from its elite 2-turn base each flush, instead of jumping onto the regular 4-turn curve.</li>
+<li><a href="items.html#rubber-glove">Rubber Glove</a>: at most one spawn per floor, none while you already hold one, and double drop weight on the floor before each Rubber Duck (every 5 floors).</li>
+<li><a href="items.html#flush-portal">Flush Portal</a> can't land on floor loot (walls, stairs, cabinets, and living baddies were already blocked; Floater puddles stay allowed).</li>
+<li>Move swipes that start on an empty item info bar count as board moves again; the bar still blocks once an item, baddie, or swap offer is showing.</li>
+<li><a href="achievements.html">Seasoned Plumber</a> Game Center / Play Games copy now matches the level-16 cap.</li>
+  </ul>
+<h3>iOS</h3>
+<ul>
+<li>Cancel appears when Hot Sauce, Throwing TP Roll, Wet Floor Sign, or Flush Portal is armed, so you can back out of aim/pick (Android already had this).</li>
+<li>A blank StoreKit entitlement scan no longer clears owned Extras — Lucky Wipe and friends stay after a long sitting.</li>
+  </ul>
+<h3>Android</h3>
+<ul>
+<li>A blank Play Billing purchase query no longer clears owned Extras (same Lucky Wipe / Extra Pocket wipe as the StoreKit bug).</li>
+  </ul>
+</section>
 <section class="release" id="v1-0-33">
   <h2>Version 1.0.33</h2>
   <p class="muted">November 20, 2026</p>
   <p>Punchier item-use animations and SFX, an Attack animations speed setting, and clearer on-board combat badges.</p>
-  <ul>
+<ul>
 <li>Static Bath Mat, Air Freshener, Hot Sauce, Bath Bomb, and TP Roll each get a short choreographed use animation with matching ElevenLabs sound effects (lightning zap, spray whoosh, bottle smash, fizzy blast, papery throw + thud).</li>
 <li>Settings → Feel: toggle Attack animations (on by default) and pick a speed from 1x to 5x so the FX finish in as little as about 20% of the 1x timing.</li>
 <li>Baddies show a dark damage badge (bottom-left) and a red HP badge (bottom-right); your plunger strength sits bottom-left on you. Android Floater puddles now show the turns-left countdown like iOS.</li>
@@ -38,7 +60,7 @@
   <h2>Version 1.0.32</h2>
   <p class="muted">November 16, 2026</p>
   <p>Snappier combat feel, clearer perk stacking on level-up, and a FLUSHED screen that names the killing blow.</p>
-  <ul>
+<ul>
 <li>Level-up perk cards show the stack you'd get if you pick them again (×2 next to the name, plus "2 of 3" when the perk stacks).</li>
 <li>Baddie walks snap into place — only hit/attack beats hold the turn. Attack arrows, hit boxes, and damage numbers draw above avatars so they stay readable.</li>
 <li>No more long deathblow hold. The FLUSHED / Work Log line names who flushed you, how (bite, gaze, Death Sauce, spill, and friends), and how many hearts it cost — e.g. "Flushed by a Hot Sauce Imp+'s Death Sauce for 3 hearts on floor 12".</li>
@@ -48,7 +70,7 @@
   <h2>Version 1.0.28</h2>
   <p class="muted">November 16, 2026</p>
   <p>Clearer inspect and rarity UI, Cut Corners S.B.D.+, deeper-floor warnings, and a big polish pass since 1.0.18.</p>
-  <ul>
+<ul>
 <li><a href="guild.html">Plumber's Guild</a> starters: unlock prices are 10× the old list, then the old prices become the Flush Coin fee charged when you start a run with that starter equipped. Your equipped starter shows on the title screen; the Work Log records the spend.</li>
 <li>Golden Plunger copy now points you at the Extras menu. Flush Coins stay pinned while you scroll the Guild.</li>
 <li>Seeing an elite baddie for the first time also unlocks its regular <a href="baddies.html">Compoopdium</a> entry. Item pages include perk steppers so you can preview damage and target counts.</li>
@@ -75,7 +97,7 @@
   <h2>Version 1.0.18</h2>
   <p class="muted">November 16, 2026</p>
   <p>Safer Flush Coin and Guild progress saves on Android, plus clearer wiki notes on which unlocks are permanent.</p>
-  <ul>
+<ul>
 <li>Android now writes your profile to disk (and nudges Auto Backup) whenever you earn Flush Coins or buy a permanent Guild unlock, so a force-stop is less likely to roll those purchases back.</li>
 <li>Saved profiles get a small upgrade pass on load (classic skin always owned, invalid loadouts cleared) so older or partially-written saves stay valid.</li>
 <li>Wiki: new <a href="guild.html">Plumber's Guild</a> page lists Flush Coin cosmetics and starting unlocks (<span class="onetime">One-time</span> pay once, keep forever).</li>
@@ -85,7 +107,7 @@
   <h2>Version 1.0.17</h2>
   <p class="muted">November 16, 2026</p>
   <p>Named elite abilities, Euphoria from Laid Brick kills, denser floor loot, free utility items, and Well-Stocked Cabinets.</p>
-  <ul>
+<ul>
 <li><a href="items.html#wet-wipe">Wet Wipes</a>, <a href="items.html#prune-juice">Prune Juice</a>, and <a href="items.html#icecold-seat">Ice-Cold Seat</a> no longer spend your turn. Use them freely as long as they have an effect (no wipe at full health; Ice-Cold Seat needs someone freezable). Attacks, moves, <a href="items.html#hold-it">Hold It!</a>, Flush Portal, and cabinet opens still spend the turn.</li>
 <li>The Compoopdium unlocks each baddie's Elite (+) card the first time you meet one (gold ring, extra health, double XP/points). Regular sightings still unlock the base entry only.</li>
 <li>Elites can appear from floor 3, capped at 1 per floor through floor 15, 2 through floor 25, then unlimited. Boss floors still never spawn elites.</li>
@@ -99,13 +121,13 @@
   <h2>Version 1.0.11</h2>
   <p class="muted">November 15, 2026</p>
   <p>The first post-launch content drop: more levels, new item and perk toys, deeper late floors, and an XP curve that rewards clearing floors without racing past the boss empty-handed.</p>
-  <ul>
+<ul>
 <li>Level cap raised to 16 (was 11), so a long sitting can pick 15 perks. See <a href="perks.html">Perks</a>.</li>
 <li>XP retuned: clearing floor 1 is enough to hit level 2; later levels slow from about 1 floor per level early to about 2 by the top. <a href="perks.html#quick-learner">Quick Learner</a> still gets you a couple levels higher by the boss. Full table on <a href="perks.html">Perks</a>.</li>
 <li>New legendary perk <a href="perks.html#senna-surge">Senna Surge</a>: permanent ×2 damage for the rest of the run, stacking with every other damage boost.</li>
 <li>Extra Rolls is gone. In its place, item-power perks: <a href="perks.html#ghost-pepper">Ghost Pepper</a>, <a href="perks.html#sauce-splash">Sauce Splash</a>, <a href="perks.html#jumbo-bath-bomb">Jumbo Bath Bomb</a>, <a href="perks.html#extra-fizzy">Extra Fizzy</a>, <a href="perks.html#high-voltage">High Voltage</a>, and <a href="perks.html#extra-zap">Extra Zap</a>.</li>
 <li><a href="items.html#prune-juice">Prune Juice</a> now triples your next damaging action — plunger, TP, Hot Sauce (and its spill), Air Freshener, Bath Bomb, or Static Bath Mat — and stacks up to 3.</li>
-<li><a href="items.html#wet-wipe">Wet Wipes</a> stack up to 10 in one bag slot.</li>
+<li><a href="items.html#wet-wipe">Wet Wipes</a> stack up to 20 in one bag slot.</li>
 <li>New legendary item <a href="items.html#moistomatic">Moistomatic</a>: keep it in your bag and it produces a Wet Wipe at the start of every floor.</li>
 <li>New uncommon perk <a href="perks.html#bidet">Bidet</a>: Wet Wipes restore 2 hearts instead of 1.</li>
 <li><a href="perks.html#second-wind">Second Wind</a> heals every 2 flushes (was 3).</li>
