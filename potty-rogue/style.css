@@ -60,7 +60,7 @@ img.icon {
 }
 /* Apple's SVG is edge-to-edge; Play's PNG has padding, so match the black pills. */
 .store-badge--apple img {
-  height: 48px;
+  height: 43px;
 }
 
 nav { margin-top: 32px; font-size: 15px; }
